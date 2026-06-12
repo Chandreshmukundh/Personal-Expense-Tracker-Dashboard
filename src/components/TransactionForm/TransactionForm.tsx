@@ -29,7 +29,7 @@ const TransactionForm = ({ editTransaction, onCancelEdit }: Props) => {
 
   const [title, setTitle] = useState(editTransaction?.title || "");
 
-  const [amount, setAmount] = useState(editTransaction?.amount || 0);
+  const [amount, setAmount] = useState<number>(editTransaction?.amount || 0);
 
   const [category, setCategory] = useState(editTransaction?.category || "Food");
 
